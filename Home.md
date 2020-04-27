@@ -1,1 +1,1 @@
-Welcome to the html5-cs3-create-responsive-website wiki!
+This repository includes all exercise folders and corrections of the book " HTML5 & CSS3 - Create a responsive website" published on Amazon and Webstreet Learning. 
